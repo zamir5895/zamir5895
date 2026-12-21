@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Zamir 👋</h1>
-<h3 align="center">Software Engineer — Backend, Cloud & AI/Agents</h3>
+<h3 align="center">Software Engineer — Backend & AI/Agents</h3>
 
 <p align="center">
   <a href="mailto:zamir.lizardo@utec.edu.pe"><img src="https://img.shields.io/badge/Email-zamir.lizardo%40utec.edu.pe-D14836?style=flat&logo=gmail&logoColor=white" /></a>
