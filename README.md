@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Zamir 👋</h1>
+<h1 align="center">Hola, soy Zamir </h1>
 <h3 align="center">Software Engineer — Backend & AI/Agents</h3>
 
 <p align="center">
