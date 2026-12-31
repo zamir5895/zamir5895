@@ -3,8 +3,6 @@
 
 <p align="center">
   <a href="mailto:zamir.lizardo@utec.edu.pe"><img src="https://img.shields.io/badge/Email-zamir.lizardo%40utec.edu.pe-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/zamir5895"><img src="https://img.shields.io/badge/GitHub-zamir5895-181717?style=flat&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Lima-Per%C3%BA-D91023?style=flat&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
